@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manvi Gurjar — Personal Blog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">MG</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#blog" class="nav-link">Blog</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#blog" class="mob-link">Blog</a></li>
+      <li><a href="#gallery" class="mob-link">Gallery</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="floating-shapes">
+      <div class="shape shape1"></div>
+      <div class="shape shape2"></div>
+      <div class="shape shape3"></div>
+      <div class="shape shape4"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Welcome to my world</p>
+      <h1 class="hero-title reveal-up">
+        <span class="title-line">Manvi</span>
+        <span class="title-line italic">Gurjar</span>
+      </h1>
+      <p class="hero-sub reveal-up">Polytechnic Student · Dreamer · Creator</p>
+      <div class="hero-cta reveal-up">
+        <a href="#about" class="btn btn-primary">Explore My Story</a>
+        <a href="#blog" class="btn btn-ghost">Read Blog</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-3d-card" id="card3d">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="card-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-initials">MG</div>
+          </div>
+          <p class="card-name">Manvi Gurjar</p>
+          <p class="card-role">Polytechnic Student</p>
+          <div class="card-tags">
+            <span>Tech</span><span>Art</span><span>Life</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-label">01 — About Me</div>
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-portrait">
+          <div class="portrait-ring r1"></div>
+          <div class="portrait-ring r2"></div>
+          <div class="portrait-ring r3"></div>
+          <div class="portrait-core">
+            <span>MG</span>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-target="2">0</span>+
+            <span class="stat-label">Years in Tech</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="15">0</span>+
+            <span class="stat-label">Blog Posts</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="8">0</span>+
+            <span class="stat-label">Projects</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2 class="section-title">A Mind Full of <em>Curiosity</em></h2>
+        <p class="about-desc">
+          Hey there! I'm Manvi — a Polytechnic student from the vibrant town of Shamli, Uttar Pradesh. I believe in the power of technology, creativity, and storytelling to change the world.
+        </p>
+        <p class="about-desc">
+          My journey into the world of engineering started with a deep love for problem-solving and tinkering with ideas. When I'm not buried in textbooks or labs, you'll find me writing about life, exploring new hobbies, or capturing moments through my lens.
+        </p>
+        <div class="about-info">
+          <div class="info-row">
+            <span class="info-icon">📍</span>
+            <span>Shamli, Uttar Pradesh, India</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">🎓</span>
+            <span>Pursuing Polytechnic (Diploma Engineering)</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">📞</span>
+            <span>91*******0</span>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">🌐</span>
+            <span>manvigurjar.blog</span>
+          </div>
+        </div>
+        <div class="skills-section">
+          <p class="skills-title">My Interests</p>
+          <div class="skills-grid">
+            <div class="skill-pill">Electronics</div>
+            <div class="skill-pill">Web Dev</div>
+            <div class="skill-pill">Photography</div>
+            <div class="skill-pill">Reading</div>
+            <div class="skill-pill">Art & Craft</div>
+            <div class="skill-pill">Travel</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="blog" id="blog">
+    <div class="section-label">02 — Blog</div>
+    <div class="blog-header">
+      <h2 class="section-title">Stories & <em>Thoughts</em></h2>
+      <p class="blog-subtext">Words from the heart, ideas from the mind</p>
+    </div>
+    <div class="blog-grid">
+
+      <article class="blog-card featured" data-tilt>
+        <div class="blog-card-img" style="background: linear-gradient(135deg, #3d2b1f, #1a0f08)">
+          <span class="blog-card-emoji">🔧</span>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Engineering</span>
+          <h3>My First Day in the Electronics Lab</h3>
+          <p>Walking into the lab for the first time, the smell of solder and the hum of machines told me — I'm exactly where I need to be...</p>
+          <div class="blog-meta">
+            <span>March 10, 2025</span>
+            <span>5 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-tilt>
+        <div class="blog-card-img" style="background: linear-gradient(135deg, #2c1a0e, #4a2e1a)">
+          <span class="blog-card-emoji">🌿</span>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Life</span>
+          <h3>Growing Up in Small-Town India</h3>
+          <p>Shamli taught me patience, community, and the kind of ambition that only quiet towns can fuel in a restless heart...</p>
+          <div class="blog-meta">
+            <span>Feb 14, 2025</span>
+            <span>4 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-tilt>
+        <div class="blog-card-img" style="background: linear-gradient(135deg, #1a1a1a, #3d3020)">
+          <span class="blog-card-emoji">💡</span>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Tech</span>
+          <h3>Why Every Student Should Learn to Code</h3>
+          <p>It's not just about software jobs — coding is the new literacy. Here's how I started and why you should too...</p>
+          <div class="blog-meta">
+            <span>Jan 28, 2025</span>
+            <span>6 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-tilt>
+        <div class="blog-card-img" style="background: linear-gradient(135deg, #3d2b1f, #0d0d0d)">
+          <span class="blog-card-emoji">📸</span>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Photography</span>
+          <h3>Finding Beauty in Everyday Moments</h3>
+          <p>My phone camera became my window — suddenly every street corner, every cup of chai told a story worth capturing...</p>
+          <div class="blog-meta">
+            <span>Jan 5, 2025</span>
+            <span>3 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-tilt>
+        <div class="blog-card-img" style="background: linear-gradient(135deg, #2a1a08, #4d3520)">
+          <span class="blog-card-emoji">📚</span>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Reading</span>
+          <h3>Books That Changed How I Think</h3>
+          <p>From Kalam to Khoury — these are the five books that rewired my brain and opened doors I didn't know existed...</p>
+          <div class="blog-meta">
+            <span>Dec 20, 2024</span>
+            <span>7 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-tilt>
+        <div class="blog-card-img" style="background: linear-gradient(135deg, #1a0f08, #352515)">
+          <span class="blog-card-emoji">✈️</span>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">Travel</span>
+          <h3>Weekend Trip to Haridwar</h3>
+          <p>The Ganga Aarti at dusk, the chants echoing across the ghats — some places don't just change your scenery, they change your soul...</p>
+          <div class="blog-meta">
+            <span>Dec 1, 2024</span>
+            <span>5 min read</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="section-label">03 — Gallery</div>
+    <h2 class="section-title">My <em>World</em> in Frames</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item g1">
+        <div class="gallery-inner">🌄</div>
+        <div class="gallery-overlay"><span>Morning Shamli</span></div>
+      </div>
+      <div class="gallery-item g2">
+        <div class="gallery-inner">⚡</div>
+        <div class="gallery-overlay"><span>Lab Days</span></div>
+      </div>
+      <div class="gallery-item g3">
+        <div class="gallery-inner">🍵</div>
+        <div class="gallery-overlay"><span>Chai Break</span></div>
+      </div>
+      <div class="gallery-item g4">
+        <div class="gallery-inner">🌸</div>
+        <div class="gallery-overlay"><span>Garden Mornings</span></div>
+      </div>
+      <div class="gallery-item g5">
+        <div class="gallery-inner">🏙️</div>
+        <div class="gallery-overlay"><span>City Lights</span></div>
+      </div>
+      <div class="gallery-item g6">
+        <div class="gallery-inner">📖</div>
+        <div class="gallery-overlay"><span>Study Corner</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-label">04 — Contact</div>
+    <div class="contact-grid">
+      <div class="contact-text">
+        <h2 class="section-title">Let's <em>Connect</em></h2>
+        <p>I love meeting new people, exchanging ideas, and collaborating on exciting projects. Don't be a stranger — drop me a message!</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>Shamli, Uttar Pradesh, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p>91*******0</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>manvi.gurjar@email.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn">Instagram</a>
+          <a href="#" class="social-btn">LinkedIn</a>
+          <a href="#" class="social-btn">Twitter</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <label for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Your Email" required />
+          <label for="email">Your Email</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message ✦</button>
+        <div class="form-success" id="formSuccess">Message sent! Thank you 🌟</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">MG</div>
+      <p class="footer-tagline">Crafted with ☕ &amp; curiosity from Shamli, UP</p>
+      <p class="footer-copy">© 2025 Manvi Gurjar. All rights reserved.</p>
+    </div>
+    <div class="footer-bg-text">MANVI</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
